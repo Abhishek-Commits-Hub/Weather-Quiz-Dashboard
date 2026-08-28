@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Weather Quiz Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>🌤️ Weather Quiz Dashboard</h1>
+      <p>Check the weather and test your knowledge.</p>
+    </header>
+    <main>
+      <section id="weather-section">
+        <h2>Weather</h2>
+        <input id="city-input" type="text" placeholder="Enter city name">
+        <button id="search-btn">Search</button>
+        <div id="weather-result">
+          <p>Search for a city to see the weather.</p>
+        </div>
+      </section>
+      <section id="quiz-section">
+        <h2>Weather Quiz</h2>
+        <p id="question-number"></p>
+        <h3 id="question"></h3>
+        <div id="answers"></div>
+        <div class="quiz-controls">
+          <button id="next-btn">Next Question</button>
+          <button id="restart-btn">Restart Quiz</button>
+        </div>
+        <p id="score">Score: 0</p>
+      </section>
+    </main>
+    <footer>
+      <p>Weather Quiz Dashboard | Built with HTML, CSS & JavaScript</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
